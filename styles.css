@@ -187,14 +187,14 @@ main {
 .about2-photo--right {
   position: absolute;
   right: 0;
-  transform: translate(-216px, 320px);
+  transform: translate(-216px, 300px);
   z-index: 1;
-  width: clamp(140px, 30vw, 734px);
+  width: clamp(140px, 30vw, 236px);
 }
 
 .about2-photo--right img {
   width: 100%;
-  aspect-ratio: 734 / 440;
+  aspect-ratio: 236 / 320;
   object-fit: cover;
   display: block;
 }
@@ -204,78 +204,3 @@ main {
     transform: translate(-10vw, 15vh);
   }
 }
-
-.recap {
-    --recap-bg: #fafafa;
-    --recap-ink: #211f1d;
-    --recap-muted: #8c887f;
-    --recap-accent: #8a8368;
-    --recap-line: #dedad0;
-    --recap-radius: 10px;
-    background: var(--recap-bg);
-    color: var(--recap-ink);
-    padding: 32px 24px;
-    max-width: 420px;
-    width: 100%;
-    margin: 0 auto;
-    justify-self: center;
-    margin-top: 65px;
-  }
-
-   .recap-head { margin-bottom: 1.25rem; }
-
-  .recap-eyebrow {
-    font-size: 0.75rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #010ef9;
-    margin: 0 0 0.4rem;
-  }
-
-   .recap-grid {
-    display: grid;
-    grid-template-columns: repeat(2, auto);
-    justify-content: center;
-    gap: 1rem 1rem;
-  }
-
-  .recap-card {
-    margin: 0;
-  }
-
-  .recap-thumb {
-    width: 160px;
-    height: 160px;
-    aspect-ratio: unset;
-    object-fit: cover;
-    border-radius: var(--recap-radius);
-    background: var(--recap-line);
-  }
-
-  .recap-card figcaption {
-    margin-top: 0.65rem;
-    align-items: baseline;
-  }
-
-  .recap-month {
-    font-size: 12px;
-  }
-
-   .recap-score {
-    font-size: 12px;
-    color: var(--recap-muted);
-    font-variant-numeric: tabular-nums;
-    font-weight: bolder;
-
-  }
-
-  @media (max-width: 900px) {
-    .about-recap-layout {
-      grid-template-columns: 1fr;
-    }
-
-     .recap {
-      max-width: 620px;
-    }
-  }
-
